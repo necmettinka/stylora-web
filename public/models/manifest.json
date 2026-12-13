@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-13T12:42:33.989Z",
+  "models": [
+    {
+      "id": "u2netp",
+      "name": "U2-NetP (Ürün Ayıklama)",
+      "version": "1.0.0",
+      "path": "/models/u2netp.onnx",
+      "sizeBytes": 4574861,
+      "sha256": "309c8469258dda742793dce0ebea8e6dd393174f89934733ecc8b14c76f4ddd8",
+      "license": "Apache-2.0",
+      "inputSize": [
+        320,
+        320
+      ],
+      "purpose": "Tek ürün ve belirgin nesne arka plan ayıklama"
+    },
+    {
+      "id": "segformer-clothes",
+      "name": "SegFormer B2 Clothes (Giysi Ayrıştırma)",
+      "version": "1.0.0-q8",
+      "path": "/models/segformer_b2_clothes_q.onnx",
+      "sizeBytes": 28837959,
+      "sha256": "2b18fbdd196a7ee12702c2fceaa6f812fe70d1154573a43bd62667b9157ee48d",
+      "license": "MIT",
+      "inputSize": [
+        512,
+        512
+      ],
+      "purpose": "Giyilmiş kıyafetleri 18 sınıf bazında ayırma ve tam kişi maskesi"
+    },
+    {
+      "id": "movenet-lightning",
+      "name": "MoveNet SinglePose Lightning (Poz Tespiti)",
+      "version": "4.0.0-q8",
+      "path": "/models/movenet_lightning_q.onnx",
+      "sizeBytes": 2789017,
+      "sha256": "5021097f4e9a4be612f2feb1d7d998f4a07b2ab3dbee0e8717e059c00315587f",
+      "license": "Apache-2.0",
+      "inputSize": [
+        192,
+        192
+      ],
+      "purpose": "17 vücut eklem noktası tespiti"
+    }
+  ],
+  "ortFiles": [
+    {
+      "path": "/ort/ort-wasm-simd-threaded.jsep.mjs",
+      "sizeBytes": 47250,
+      "sha256": "7838b4b2e77d6f1a739cd0de800e7f18a089328b365e6af4d416a88a94fd7fd3"
+    },
+    {
+      "path": "/ort/ort-wasm-simd-threaded.jsep.wasm",
+      "sizeBytes": 29520971,
+      "sha256": "5ab8361783822d02a57d1e97cf2514bceb451a628f2b29ae0d7b6e618201ff8f"
+    },
+    {
+      "path": "/ort/ort-wasm-simd-threaded.mjs",
+      "sizeBytes": 24738,
+      "sha256": "30ed0b5cd1182ede931fea448afb567d4dc705ec957af09f108a2be5f770dac3"
+    },
+    {
+      "path": "/ort/ort-wasm-simd-threaded.wasm",
+      "sizeBytes": 14848852,
+      "sha256": "4b884c203b0fa48d057be3332c65513ff85aa3c5bddd6946acc0fab7ecda001d"
+    }
+  ]
+}

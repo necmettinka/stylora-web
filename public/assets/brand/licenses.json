@@ -1,0 +1,24 @@
+{
+  "assets": [
+    {
+      "file": "/assets/brand/rack-hero.webp",
+      "source": "STYLORA Original Generated Editorial Asset",
+      "license": "Proprietary / Bundled with STYLORA Web"
+    },
+    {
+      "file": "/assets/brand/stylist-cover.webp",
+      "source": "STYLORA Original Generated Editorial Asset",
+      "license": "Proprietary / Bundled with STYLORA Web"
+    },
+    {
+      "file": "/assets/brand/mannequin.png",
+      "source": "STYLORA Original Generated Studio Mannequin",
+      "license": "Proprietary / Bundled with STYLORA Web"
+    },
+    {
+      "file": "/fonts/*.woff2",
+      "source": "Google Fonts (Playfair Display, Manrope)",
+      "license": "SIL Open Font License 1.1"
+    }
+  ]
+}
